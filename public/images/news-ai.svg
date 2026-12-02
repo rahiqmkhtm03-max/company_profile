@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none" role="img" aria-label="Ilustrasi AI Generatif dan Analitika Finansial">
+  <defs>
+    <linearGradient id="ai-bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111C2C" />
+      <stop offset="100%" stop-color="#004275" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#ai-bg)" />
+  <rect x="160" y="110" width="880" height="455" rx="20" fill="#FFFFFF" fill-opacity="0.06" stroke="#60C1E5" stroke-opacity="0.35" stroke-width="2" />
+  <!-- Top Bar -->
+  <rect x="200" y="148" width="180" height="18" rx="4" fill="#60C1E5" />
+  <rect x="850" y="148" width="150" height="18" rx="9" fill="#A0E0EF" fill-opacity="0.3" />
+  <!-- Line Chart -->
+  <path d="M220 440L360 390L490 410L620 295L750 325L940 215" stroke="#73D2F7" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="360" cy="390" r="8" fill="#FFFFFF" />
+  <circle cx="620" cy="295" r="8" fill="#FFFFFF" />
+  <circle cx="940" cy="215" r="10" fill="#60C1E5" />
+  <!-- Metric Pills -->
+  <rect x="220" y="475" width="210" height="52" rx="10" fill="#005A9C" fill-opacity="0.8" />
+  <rect x="460" y="475" width="210" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.12" />
+  <rect x="700" y="475" width="240" height="52" rx="10" fill="#FFFFFF" fill-opacity="0.12" />
+</svg>

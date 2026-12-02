@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none" role="img" aria-label="Logo Belways">
+  <defs>
+    <linearGradient id="belways-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#005A9C" />
+      <stop offset="100%" stop-color="#004275" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="url(#belways-bg)" />
+  <rect x="4" y="4" width="120" height="120" rx="20" stroke="#A0E0EF" stroke-opacity="0.28" stroke-width="2" />
+  <path
+    d="M40 30H70C84.3594 30 94 37.8 94 49C94 56.2 89.4 61.6 82.4 63.8C90.8 66.2 96 72.4 96 81.2C96 93.4 85.8 100 71 100H40V30ZM55.5 58.2H68.8C75.6 58.2 79.4 55 79.4 49.8C79.4 44.6 75.6 41.8 68.8 41.8H55.5V58.2ZM55.5 88.2H70.2C77.8 88.2 81.8 84.8 81.8 79.2C81.8 73.6 77.6 69.8 70.2 69.8H55.5V88.2Z"
+    fill="#FFFFFF"
+  />
+  <circle cx="96" cy="32" r="7" fill="#60C1E5" />
+</svg>

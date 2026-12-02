@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 920" fill="none" role="img" aria-label="Ilustrasi Tim Engineer dan Arsitek Sistem Belways">
+  <defs>
+    <linearGradient id="about-bg" x1="0" y1="0" x2="1000" y2="920" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E7EEFF" />
+      <stop offset="100%" stop-color="#D0DAF1" />
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#004275" />
+      <stop offset="100%" stop-color="#005A9C" />
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="920" fill="url(#about-bg)" />
+  <g opacity="0.35" stroke="#465F88" stroke-opacity="0.2">
+    <path d="M0 160H1000M0 320H1000M0 480H1000M0 640H1000M0 800H1000" />
+    <path d="M160 0V920M320 0V920M480 0V920M640 0V920M800 0V920" />
+  </g>
+  <!-- Main Blueprint Board -->
+  <rect x="90" y="100" width="820" height="520" rx="20" fill="url(#panel)" />
+  <rect x="130" y="145" width="220" height="22" rx="6" fill="#60C1E5" />
+  <rect x="130" y="185" width="380" height="14" rx="4" fill="#FFFFFF" fill-opacity="0.55" />
+  <!-- Architecture Layers -->
+  <rect x="130" y="240" width="740" height="95" rx="12" fill="#FFFFFF" fill-opacity="0.1" stroke="#A0E0EF" stroke-opacity="0.35" />
+  <rect x="155" y="270" width="160" height="35" rx="8" fill="#60C1E5" fill-opacity="0.9" />
+  <rect x="340" y="270" width="160" height="35" rx="8" fill="#FFFFFF" fill-opacity="0.22" />
+  <rect x="525" y="270" width="160" height="35" rx="8" fill="#FFFFFF" fill-opacity="0.22" />
+  <rect x="710" y="270" width="135" height="35" rx="8" fill="#A0E0EF" fill-opacity="0.35" />
+
+  <rect x="130" y="360" width="740" height="95" rx="12" fill="#FFFFFF" fill-opacity="0.08" stroke="#A0E0EF" stroke-opacity="0.25" />
+  <rect x="155" y="390" width="220" height="35" rx="8" fill="#FFFFFF" fill-opacity="0.2" />
+  <rect x="400" y="390" width="220" height="35" rx="8" fill="#60C1E5" fill-opacity="0.7" />
+  <rect x="645" y="390" width="200" height="35" rx="8" fill="#FFFFFF" fill-opacity="0.2" />
+
+  <rect x="130" y="480" width="740" height="95" rx="12" fill="#FFFFFF" fill-opacity="0.08" stroke="#A0E0EF" stroke-opacity="0.25" />
+  <circle cx="195" cy="528" r="20" fill="#60C1E5" />
+  <rect x="235" y="514" width="320" height="14" rx="4" fill="#FFFFFF" fill-opacity="0.7" />
+  <rect x="235" y="538" width="210" height="10" rx="4" fill="#A0E0EF" fill-opacity="0.5" />
+
+  <!-- Team Silhouette Cards -->
+  <rect x="120" y="655" width="230" height="170" rx="16" fill="#FFFFFF" stroke="#C1C7D2" />
+  <circle cx="235" cy="712" r="28" fill="#005A9C" fill-opacity="0.15" />
+  <circle cx="235" cy="705" r="12" fill="#005A9C" />
+  <path d="M214 734C214 724 223 719 235 719C247 719 256 724 256 734" fill="#005A9C" />
+  <rect x="165" y="758" width="140" height="14" rx="4" fill="#111C2C" fill-opacity="0.8" />
+  <rect x="185" y="782" width="100" height="10" rx="4" fill="#465F88" fill-opacity="0.5" />
+
+  <rect x="385" y="655" width="230" height="170" rx="16" fill="#FFFFFF" stroke="#C1C7D2" />
+  <circle cx="500" cy="712" r="28" fill="#005A9C" fill-opacity="0.15" />
+  <circle cx="500" cy="705" r="12" fill="#004275" />
+  <path d="M479 734C479 724 488 719 500 719C512 719 521 724 521 734" fill="#004275" />
+  <rect x="430" y="758" width="140" height="14" rx="4" fill="#111C2C" fill-opacity="0.8" />
+  <rect x="450" y="782" width="100" height="10" rx="4" fill="#465F88" fill-opacity="0.5" />
+
+  <rect x="650" y="655" width="230" height="170" rx="16" fill="#FFFFFF" stroke="#C1C7D2" />
+  <circle cx="765" cy="712" r="28" fill="#60C1E5" fill-opacity="0.25" />
+  <circle cx="765" cy="705" r="12" fill="#00475A" />
+  <path d="M744 734C744 724 753 719 765 719C777 719 786 724 786 734" fill="#00475A" />
+  <rect x="695" y="758" width="140" height="14" rx="4" fill="#111C2C" fill-opacity="0.8" />
+  <rect x="715" y="782" width="100" height="10" rx="4" fill="#465F88" fill-opacity="0.5" />
+</svg>

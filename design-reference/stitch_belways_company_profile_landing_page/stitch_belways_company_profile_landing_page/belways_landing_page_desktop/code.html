@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+
+<html lang="id"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { "colors": { "on-secondary-fixed": "#001b3d", "surface-bright": "#f9f9ff", "primary-fixed": "#d2e4ff", "on-background": "#111c2c", "secondary-container": "#b6d0ff", "inverse-primary": "#a1c9ff", "error-container": "#ffdad6", "tertiary-container": "#006079", "secondary-fixed-dim": "#aec7f7", "surface-container-high": "#dee8ff", "secondary-fixed": "#d6e3ff", "on-secondary": "#ffffff", "surface-card": "#FFFFFF", "on-tertiary-fixed": "#001f29", "on-tertiary": "#ffffff", "on-surface-variant": "#414750", "on-primary-fixed": "#001c37", "primary-fixed-dim": "#a1c9ff", "surface-container-low": "#f0f3ff", "outline": "#727781", "on-secondary-container": "#3f5881", "on-primary": "#ffffff", "border-hairline": "#E2E8F0", "surface-dim": "#d0daf1", "on-error": "#ffffff", "secondary": "#465f88", "on-secondary-fixed-variant": "#2e476f", "surface-container-highest": "#d8e3f9", "primary": "#004275", "tertiary-fixed-dim": "#73d2f7", "on-surface": "#111c2c", "background": "#f9f9ff", "tertiary": "#00475a", "surface": "#f9f9ff", "inverse-on-surface": "#ebf1ff", "on-tertiary-container": "#7edbff", "inverse-surface": "#263142", "primary-container": "#005a9c", "sky-tint": "#A0E0EF", "outline-variant": "#c1c7d2", "on-error-container": "#93000a", "surface-container-lowest": "#ffffff", "surface-tint": "#1261a3", "surface-variant": "#d8e3f9", "on-tertiary-fixed-variant": "#004d62", "error": "#ba1a1a", "tertiary-fixed": "#baeaff", "surface-subtle": "#F6F9FC", "on-primary-container": "#afd1ff", "surface-container": "#e7eeff", "on-primary-fixed-variant": "#00487f" }, "borderRadius": { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" }, "spacing": { "space-xs": "0.25rem", "gutter": "1.5rem", "margin": "2rem", "space-md": "1rem", "space-sm": "0.5rem", "space-xl": "2.5rem", "space-lg": "1.5rem" }, "fontFamily": { "headline-lg": [ "Plus Jakarta Sans" ], "body-md": [ "Inter" ], "headline-lg-mobile": [ "Plus Jakarta Sans" ], "label-sm": [ "Inter" ], "body-lg": [ "Inter" ], "display-hero-mobile": [ "Plus Jakarta Sans" ], "headline-sm": [ "Plus Jakarta Sans" ], "headline-md": [ "Plus Jakarta Sans" ], "display-hero": [ "Plus Jakarta Sans" ], "body-sm": [ "Inter" ], "label-md": [ "Inter" ] }, "fontSize": { "headline-lg": [ "40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "body-md": [ "15px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" } ], "headline-lg-mobile": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "700" } ], "label-sm": [ "12px", { "lineHeight": "16px", "letterSpacing": "0.04em", "fontWeight": "600" } ], "body-lg": [ "18px", { "lineHeight": "28px", "letterSpacing": "-0.01em", "fontWeight": "400" } ], "display-hero-mobile": [ "36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" } ], "headline-sm": [ "20px", { "lineHeight": "28px", "letterSpacing": "0em", "fontWeight": "600" } ], "headline-md": [ "28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" } ], "display-hero": [ "56px", { "lineHeight": "64px", "letterSpacing": "-0.03em", "fontWeight": "700" } ], "body-sm": [ "13px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" } ], "label-md": [ "14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" } ] } } } };</script></head><body class="bg-surface font-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 z-50 bg-surface-card/90 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)]"><div class="h-20 max-w-[1280px] mx-auto px-6 lg:px-8 flex items-center justify-between gap-6"><div class="flex items-center gap-3 shrink-0"><img alt="Belways Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBSF3X8zVzaWwXNMoXQS9MXVuvLNVfvX5x2aHH79Fx5s2bLD59Q17-j4onEVxisq_4wi4esWNNyz8xzPen2Ys-IJ-29EtY_mHqKvTz2OUHBYwe4Ij5gf_1bUweDHImGWIFjWexaZy5TJIfIV9CfLIEyfbQJCx-OpgDD0qYhUeh13ZkIOc_aqJ9Suf_ugFSl6lcLz8QY6djc_MPra7bHrpk8CQEUZmXHLI-QTNj5AvbB"/><span class="font-headline-sm text-headline-sm text-primary font-bold tracking-tight hidden sm:inline-block">Belways</span></div><nav class="hidden lg:flex items-center gap-8" data-active-classes="bg-primary-container text-on-primary font-semibold rounded-lg px-3 py-1.5"><a aria-current="page" class="transition-colors bg-primary-container text-on-primary font-semibold rounded-lg px-3 py-1.5" data-path="beranda" href="#">Beranda</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-1.5" data-path="tentang-kami" href="#">Tentang Kami</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-1.5" data-path="layanan" href="#">Layanan</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-1.5" data-path="berita" href="#">Berita</a><a class="font-label-md text-label-md text-on-surface-variant hover:text-primary transition-colors py-1.5" data-path="kontak" href="#">Kontak</a></nav><div class="flex items-center gap-4 shrink-0"><a class="font-label-md text-label-md text-primary hover:text-on-surface font-semibold px-4 py-2 rounded-lg transition-colors hidden sm:inline-block" data-path="masuk" href="#">Masuk</a><a class="font-label-md text-label-md bg-primary-container text-on-primary hover:bg-primary font-semibold px-5 py-2.5 rounded-lg shadow-sm hover:-translate-y-0.5 transition-all text-center" data-path="konsultasi-gratis" href="#">Konsultasi Gratis</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-420px)]"><div class="flex flex-col w-full">
+<!-- HERO SECTION -->
+<section class="relative w-full overflow-hidden bg-gradient-to-b from-surface-subtle via-surface to-surface-container-low py-16 lg:py-24">
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-primary-fixed/20 blur-3xl pointer-events-none"></div>
+<div class="absolute bottom-0 -left-20 w-80 h-80 rounded-full bg-sky-tint/25 blur-3xl pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8 relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+<!-- Text Column -->
+<div class="lg:col-span-7 space-y-8">
+<div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-sky-tint/20">
+<span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+<span class="font-label-sm text-label-sm text-on-secondary-fixed uppercase tracking-wider font-semibold">Transformasi Digital &amp; Enterprise IT</span>
+</div>
+<h1 class="font-display-hero text-headline-lg lg:text-display-hero text-on-background tracking-tight">
+            Transformasi Digital Terpercaya untuk Akselerasi Bisnis Indonesia
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Belways mendampingi perusahaan enterprise dan berkembang dalam mengintegrasikan teknologi cloud, pengembangan aplikasi kustom, dan optimasi arsitektur digital.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-2">
+<a class="inline-flex items-center gap-2 font-label-md text-label-md bg-primary-container hover:bg-primary text-on-primary px-7 py-3.5 rounded transition-all duration-200 shadow-md hover:-translate-y-0.5 font-semibold" href="#kontak">
+<span>Jadwalkan Konsultasi</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 font-label-md text-label-md bg-surface-card hover:bg-surface-container-low text-primary px-6 py-3.5 rounded transition-all duration-200 font-semibold shadow-sm" href="#layanan">
+<span>Jelajahi Solusi Kami</span>
+<span class="material-symbols-outlined text-[18px]">hub</span>
+</a>
+</div>
+<!-- Enterprise Metrics Bar -->
+<div class="grid grid-cols-3 gap-6 pt-6 max-w-xl">
+<div class="space-y-1">
+<div class="h-0.5 w-8 bg-sky-tint mb-2"></div>
+<div class="font-headline-md text-headline-md text-on-background font-bold tracking-tight">99.8%</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Kepuasan Klien</div>
+</div>
+<div class="space-y-1">
+<div class="h-0.5 w-8 bg-sky-tint mb-2"></div>
+<div class="font-headline-md text-headline-md text-on-background font-bold tracking-tight">120+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Proyek Terselesaikan</div>
+</div>
+<div class="space-y-1">
+<div class="h-0.5 w-8 bg-sky-tint mb-2"></div>
+<div class="font-headline-md text-headline-md text-on-background font-bold tracking-tight">12+</div>
+<div class="font-body-sm text-body-sm text-on-surface-variant">Tahun Pengalaman</div>
+</div>
+</div>
+</div>
+<!-- Visual Column -->
+<div class="lg:col-span-5 relative">
+<div class="relative rounded-xl overflow-hidden shadow-xl bg-surface-card">
+<img alt="Belways Digital Transformation Consulting Office" class="w-full h-[440px] lg:h-[480px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATR15X0S-uz4Yhjxdz9W-4GBgVnXl6G0VfXPi8SKWg9uURnfS73jCQHWYPIit87GX-USa5x1ySTfv1bQKCP-5aFf4RXHB7ThXu9lnYHfl1ydqtK80dq7FIDb-Cl-VoMhSf2Djw0GG3yYVr2q07dAoxMk3lNqzsQRuVdTS25O-TYUBQ6OFY8LEpYew7hfJPeEYYL9Dg24xWbt1eRny2WlSgkMbv29ksoQ3cosY397M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-background/70 via-transparent to-transparent"></div>
+<!-- Floating Badge Glassmorphic -->
+<div class="absolute bottom-6 left-6 right-6 p-4 rounded-lg bg-surface-card/90 backdrop-blur-md shadow-md flex items-center gap-3.5">
+<div class="w-11 h-11 rounded bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[24px]">verified_user</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-background font-bold leading-tight">Enterprise Grade Security</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">ISO 27001 Certified &amp; Regulatory Compliant</p>
+</div>
+</div>
+</div>
+<!-- Micro Badge Floating Top Right -->
+<div class="absolute -top-4 -right-4 bg-surface-card px-4 py-2.5 rounded-lg shadow-md flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-fixed-dim"></span>
+<span class="font-label-sm text-label-sm text-on-background font-semibold">Tier-1 SLA 99.99%</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TENTANG KAMI SECTION -->
+<section class="w-full py-20 lg:py-28 bg-surface-card" id="tentang-kami">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<!-- Visual with Badge -->
+<div class="lg:col-span-5 relative order-2 lg:order-1">
+<div class="relative rounded-xl overflow-hidden shadow-lg">
+<img alt="Tim Profesional Belways di SCBD Jakarta" class="w-full h-[460px] object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8irhzLJvuzNXd0MPNCVDGn3QXghe10GDca21AcWT234EK0Z7pUoXE_tYidwhTPaSfQ5oWa9R4eTsd7juoPHf0SLdb68KXUSYJtU59YqamTzGu63KqTb2mNBEe1UYm8gaWSZH65NMnu9TIihNBIcsn2seutZWx3ShZXezmLdER3jz1StUbRFsoShv5jaC0CSP7XNSNdflmB4Izga7wezUu4CNy1y0wKvK96wTBUSU"/>
+<div class="absolute inset-0 bg-primary/10 mix-blend-multiply pointer-events-none"></div>
+</div>
+<!-- Floating Stat Badge -->
+<div class="absolute -bottom-6 -right-4 sm:right-6 bg-surface-card p-5 rounded-lg shadow-xl max-w-xs">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded bg-sky-tint/30 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[26px]">groups</span>
+</div>
+<div>
+<div class="font-headline-sm text-headline-sm font-bold text-on-background">50+ Engineer</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Bersertifikasi AWS, Azure &amp; CISSP</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Narrative Column -->
+<div class="lg:col-span-7 space-y-6 order-1 lg:order-2">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-fixed/50">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed uppercase tracking-wider font-semibold">TENTANG BELWAYS</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-background">
+            Mitra Strategis Pertumbuhan Teknologi Sejak 2012
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+            Didirikan dengan visi memperkuat kapabilitas teknologi korporasi nasional, Belways berkomitmen menghadirkan solusi teknologi mutakhir yang dirancang khusus untuk lanskap industri Indonesia dengan kepatuhan standar kelas dunia.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Kami memadukan ketajaman arsitektur rekayasa perangkat lunak modern, protokol keamanan ketat, dan metodologi gesit (Agile) guna memastikan inisiatif transformasi menghasilkan nilai komersial nyata serta efisiensi berkelanjutan.
+          </p>
+<!-- 3 Keunggulan Utama -->
+<div class="space-y-4 pt-4">
+<!-- Strength 1 -->
+<div class="p-4 rounded-lg bg-surface-subtle hover:bg-surface-container-low transition-colors duration-200 flex items-start gap-4">
+<div class="w-11 h-11 rounded bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">cloud_sync</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[17px] leading-6 font-semibold text-on-background">Arsitektur Skalabel &amp; Andal</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Sistem dirancang untuk ekspansi tanpa batas dengan arsitektur microservices dan komitmen zero-downtime.</p>
+</div>
+</div>
+<!-- Strength 2 -->
+<div class="p-4 rounded-lg bg-surface-subtle hover:bg-surface-container-low transition-colors duration-200 flex items-start gap-4">
+<div class="w-11 h-11 rounded bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">shield</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[17px] leading-6 font-semibold text-on-background">Keamanan Data Standar Global</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Kepatuhan ketat terhadap UU Perlindungan Data Pribadi (PDP), regulasi OJK/BI, dan sertifikasi ISO 27001.</p>
+</div>
+</div>
+<!-- Strength 3 -->
+<div class="p-4 rounded-lg bg-surface-subtle hover:bg-surface-container-low transition-colors duration-200 flex items-start gap-4">
+<div class="w-11 h-11 rounded bg-primary/10 flex items-center justify-center shrink-0 text-primary">
+<span class="material-symbols-outlined text-[22px]">support_agent</span>
+</div>
+<div>
+<h3 class="font-headline-sm text-[17px] leading-6 font-semibold text-on-background">Dukungan Penuh &amp; Pendampingan 24/7</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">Tim engineer, site reliability engineer (SRE), dan analis berdedikasi responsif sepanjang waktu menjaga stabilitas bisnis Anda.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- LAYANAN KAMI SECTION -->
+<section class="w-full py-20 lg:py-28 bg-surface-subtle" id="layanan">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8">
+<!-- Section Header -->
+<div class="max-w-3xl space-y-4 mb-14">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-tint/25">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed uppercase tracking-wider font-semibold">LAYANAN UNGGULAN</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-background">
+          Solusi Komprehensif untuk Setiap Tahap Evolusi Bisnis
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Dari peremajaan sistem warisan (legacy) hingga adopsi arsitektur data prediktif cerdas, kami merancang fondasi digital masa depan perusahaan Anda.
+        </p>
+</div>
+<!-- 6 Service Cards Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+<!-- Service 1 -->
+<div class="bg-surface-card p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">cloud</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">Cloud Core</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-background group-hover:text-primary transition-colors">
+              Cloud &amp; DevOps Architecture
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Migrasi cloud terencana, strategi multi-cloud berkinerja tinggi pada AWS, GCP, dan Microsoft Azure dengan pipeline CI/CD terotomasi penuh.
+            </p>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-primary font-semibold font-label-md text-label-md">
+<span>Pelajari Arsitektur</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</div>
+</div>
+<!-- Service 2 -->
+<div class="bg-surface-card p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">terminal</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">Software</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-background group-hover:text-primary transition-colors">
+              Custom Enterprise Software
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Pengembangan aplikasi inti bisnis tailor-made, solusi ERP terintegrasi, modular core banking platform, dan portal eksekutif berperforma kilat.
+            </p>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-primary font-semibold font-label-md text-label-md">
+<span>Pelajari Software</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</div>
+</div>
+<!-- Service 3 -->
+<div class="bg-surface-card p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">lock</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">Keamanan</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-background group-hover:text-primary transition-colors">
+              Cybersecurity &amp; Data Governance
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Audit kerentanan berkala, arsitektur perimeter Zero-Trust, penetration testing, serta pemenuhan regulasi perlindungan data pribadi nasional.
+            </p>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-primary font-semibold font-label-md text-label-md">
+<span>Audit Keamanan</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</div>
+</div>
+<!-- Service 4 -->
+<div class="bg-surface-card p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">insights</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">Kecerdasan Data</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-background group-hover:text-primary transition-colors">
+              AI &amp; Data Analytics Platform
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Otomatisasi intelijen bisnis, visualisasi metrik real-time, data warehousing terpusat, dan predictive AI engine untuk keputusan strategis akurat.
+            </p>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-primary font-semibold font-label-md text-label-md">
+<span>Eksplorasi Analitika</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</div>
+</div>
+<!-- Service 5 -->
+<div class="bg-surface-card p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">cable</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">Integrasi</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-background group-hover:text-primary transition-colors">
+              API &amp; Legacy Modernization
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Koneksi ekosistem mikroservis mulus, bridging sistem legacy perbankan atau manufaktur menuju API terbuka yang aman dan modular.
+            </p>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-primary font-semibold font-label-md text-label-md">
+<span>Solusi Modernisasi</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</div>
+</div>
+<!-- Service 6 -->
+<div class="bg-surface-card p-8 rounded-xl shadow-sm hover:shadow-lg transition-all duration-300 flex flex-col justify-between group hover:-translate-y-1">
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<div class="w-12 h-12 rounded bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary-container group-hover:text-on-primary transition-colors">
+<span class="material-symbols-outlined text-[26px]">manage_accounts</span>
+</div>
+<span class="font-label-sm text-label-sm px-2.5 py-1 rounded-full bg-surface-container text-on-surface-variant">Advisory</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-background group-hover:text-primary transition-colors">
+              IT Strategy &amp; Managed Services
+            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Layanan CTO-as-a-Service, audit tata kelola TI korporat, pemeliharaan infrastruktur proaktif, dan optimalisasi belanja modal teknologi.
+            </p>
+</div>
+<div class="pt-6 mt-6 flex items-center justify-between text-primary font-semibold font-label-md text-label-md">
+<span>Konsultasi Strategi</span>
+<span class="material-symbols-outlined text-[18px] transition-transform group-hover:translate-x-1">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- BERITA & WAWASAN SECTION -->
+<section class="w-full py-20 lg:py-28 bg-surface-card" id="berita">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+<div class="max-w-2xl space-y-3">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary-fixed/50">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed uppercase tracking-wider font-semibold">BERITA &amp; ARTIKEL TERBARU</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-background">
+            Wawasan Terkini Seputar Transformasi Digital
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Analisis industri mendalam, studi kasus arsitektur, dan panduan regulasi teknologi dari para pakar Belways.
+          </p>
+</div>
+<a class="hidden md:inline-flex items-center gap-2 font-label-md text-label-md text-primary font-semibold hover:text-on-secondary-fixed transition-colors" href="#">
+<span>Lihat Semua Berita</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- Articles Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<article class="bg-surface-subtle rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+<div class="relative h-52 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="High tech server room corridor with cyan glowing fiber optic cables and server racks representing hybrid enterprise cloud infrastructure migration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEhvsxSTFr8SdCTrxh-_zIeiswiniKnK-Q-F4DeQP88bNEEmG9GqOyjl_qTfXfh7R4pE-hitTWHO1qPgr0kbBOOEhlwN67bqRLOpgDt_n5pncdLw6L-WAGB_0HtS3NCkKaRHgOb8Kk4A2XlJlMe-0puAhCLCXxpaNB9YmQZALNovtuwH5Nav1X2wAJChL5_PvNRVmh1eZ_LvyL-ksFQzwPRRET1fgXA73xYy3eMTg"/>
+<div class="absolute top-4 left-4 bg-surface-card/90 backdrop-blur-sm px-3 py-1 rounded text-primary font-semibold font-label-sm text-label-sm">
+              Cloud Tech
+            </div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                24 Oktober 2024
+              </span>
+<h3 class="font-headline-sm text-[18px] leading-6 font-semibold text-on-background group-hover:text-primary transition-colors">
+                Strategi Migrasi Hybrid Cloud Tanpa Disrupsi Operasional bagi Korporasi
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Panduan praktis mitigasi risiko downtime dan optimasi biaya infrastruktur TI pada era multi-cloud dengan protokol rollback otomatis.
+              </p>
+</div>
+<div class="pt-2">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform" href="#">
+<span>Baca Selengkapnya</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="bg-surface-subtle rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+<div class="relative h-52 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Corporate legal and cyber security compliance team reviewing sensitive encrypted data flows on digital tablets in a bright Jakarta modern office." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDrDSNuYVGKiLr5M3zRySC6NV2rLT3OCaEbSIbwF_hK5GMsmldqXB8Gxn0QkV8rxVpShlhQFBsOk1_MwAUWAloiLtd50a0ynE8CgE5T3CsdA15Ru_ov0Z_WRAqF--QjSQfvrOPZB-TxFHTk4T24JeOrHj5aT8Smc7q7O50x2uDzLt0U12mlg7_0GXWPYt974kIRMhg1pBqnygEXerMysTy3oTdsO0u2Jcmue6iRQU"/>
+<div class="absolute top-4 left-4 bg-surface-card/90 backdrop-blur-sm px-3 py-1 rounded text-primary font-semibold font-label-sm text-label-sm">
+              Keamanan Siber
+            </div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                18 Oktober 2024
+              </span>
+<h3 class="font-headline-sm text-[18px] leading-6 font-semibold text-on-background group-hover:text-primary transition-colors">
+                Menghadapi Regulasi UU PDP: Langkah Nyata Penguatan Tata Kelola Data Perusahaan
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Langkah terukur yang wajib diambil direksi dan divisi TI dalam memproteksi aset data pelanggan serta menghindari sanksi administratif kepatuhan.
+              </p>
+</div>
+<div class="pt-2">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform" href="#">
+<span>Baca Selengkapnya</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="bg-surface-subtle rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-all duration-300 flex flex-col group">
+<div class="relative h-52 w-full overflow-hidden bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Futuristic financial data analytics graphs and artificial intelligence dashboard displayed on sleek glass screens in an executive boardroom." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCfcvJqlduqGVzqUXu_3PSkrbM1rfhqoo2QJJ46csz-D-kZkIy_JrG0pjk9N_piWXo5NcOCTyFzTd3ZVm7W_TROHxeIKaJM-DEzbywIVi36MQQ-qXyaJubiFeeKQN0onEfQYp6BlAn1fl4Udy8AjjcEZ2f9c8KTXP5jHLP3AeweovgGVTPTXyt4p5M0cBP4mVyj8px7Hk-5wyb2m-2Tz9IhdVwci2BfuALxXGGZjI"/>
+<div class="absolute top-4 left-4 bg-surface-card/90 backdrop-blur-sm px-3 py-1 rounded text-primary font-semibold font-label-sm text-label-sm">
+              AI Terapan
+            </div>
+</div>
+<div class="p-6 flex-1 flex flex-col justify-between space-y-4">
+<div class="space-y-2.5">
+<span class="font-label-sm text-label-sm text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px]">calendar_today</span>
+                05 Oktober 2024
+              </span>
+<h3 class="font-headline-sm text-[18px] leading-6 font-semibold text-on-background group-hover:text-primary transition-colors">
+                Pemanfaatan AI Generatif dalam Otomasi Alur Kerja Operasional Finansial
+              </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+                Kajian implementasi otomasi cerdas yang terbukti meningkatkan efisiensi proses audit rekonsiliasi dan verifikasi dokumen hingga 40%.
+              </p>
+</div>
+<div class="pt-2">
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-primary font-semibold group-hover:translate-x-1 transition-transform" href="#">
+<span>Baca Selengkapnya</span>
+<span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Mobile Button -->
+<div class="text-center mt-10 md:hidden">
+<a class="inline-flex items-center gap-2 font-label-md text-label-md bg-surface-container-high px-6 py-3 rounded text-primary font-semibold" href="#">
+<span>Lihat Semua Berita</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<!-- KONTAK KAMI SECTION -->
+<section class="w-full py-20 lg:py-28 bg-surface-subtle" id="kontak">
+<div class="max-w-[1280px] mx-auto px-6 lg:px-8">
+<div class="max-w-3xl space-y-3 mb-14">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-sky-tint/25">
+<span class="font-label-sm text-label-sm text-on-secondary-fixed uppercase tracking-wider font-semibold">HUBUNGI KAMI</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-background">
+          Siap Memulai Transformasi Digital Anda Bersama Kami?
+        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Konsultasikan kebutuhan spesifik sistem informasi dan infrastruktur organisasi Anda bersama konsultan teknis kami.
+        </p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+<!-- Left Column: Form & Direct Contact -->
+<div class="lg:col-span-7 space-y-8">
+<!-- Form Card -->
+<div class="bg-surface-card p-8 sm:p-10 rounded-xl shadow-md space-y-6">
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-background">
+              Kirimkan Kebutuhan Proyek Anda
+            </h3>
+<form class="space-y-5" id="contactForm" onsubmit="event.preventDefault(); document.getElementById('successToast').classList.remove('hidden');">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="fullName">Nama Lengkap *</label>
+<input class="w-full px-4 py-3 rounded bg-surface-card text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="fullName" placeholder="Bpk. / Ibu Nama Lengkap" required="" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="companyEmail">Email Perusahaan *</label>
+<input class="w-full px-4 py-3 rounded bg-surface-card text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="companyEmail" placeholder="nama@perusahaan.co.id" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="phone">Nomor Telepon / WhatsApp *</label>
+<input class="w-full px-4 py-3 rounded bg-surface-card text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="phone" placeholder="+62 812 xxxx xxxx" required="" type="tel"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="serviceInterest">Kebutuhan Layanan *</label>
+<select class="w-full px-4 py-3 rounded bg-surface-card text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm" id="serviceInterest">
+<option value="cloud">Cloud &amp; DevOps Architecture</option>
+<option value="software">Custom Enterprise Software</option>
+<option value="cyber">Cybersecurity &amp; Data Governance</option>
+<option value="ai">AI &amp; Data Analytics Platform</option>
+<option value="api">API Integration &amp; Legacy Modernization</option>
+<option value="advisory">IT Strategy &amp; Managed Services</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-md text-label-md text-on-surface font-semibold" for="message">Ringkasan Kebutuhan Proyek *</label>
+<textarea class="w-full px-4 py-3 rounded bg-surface-card text-on-surface font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-primary shadow-sm resize-none" id="message" placeholder="Jelaskan secara singkat tantangan, target penyelesaian, atau spesifikasi teknologi yang Anda butuhkan..." required="" rows="4"></textarea>
+</div>
+<button class="w-full sm:w-auto inline-flex items-center justify-center gap-2 font-label-md text-label-md bg-primary-container hover:bg-primary text-on-primary font-semibold px-8 py-3.5 rounded shadow transition-all duration-200 hover:-translate-y-0.5" type="submit">
+<span>Kirim Pesan Sekarang</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+<div class="hidden p-4 rounded bg-surface-container-high text-on-primary-fixed-variant font-body-sm text-body-sm flex items-center gap-3" id="successToast">
+<span class="material-symbols-outlined text-primary text-[20px]">check_circle</span>
+<span>Terima kasih! Pesan Anda telah kami terima. Tim konsultan Belways akan segera menghubungi dalam 1x24 jam kerja.</span>
+</div>
+</form>
+</div>
+<!-- Contact Quick Details -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="p-5 rounded-lg bg-surface-card shadow-sm flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">phone_in_talk</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Telepon &amp; WhatsApp</p>
+<p class="font-body-md text-body-md text-on-background font-semibold">+62 21 5088 9200</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">+62 811 8899 220</p>
+</div>
+</div>
+<div class="p-5 rounded-lg bg-surface-card shadow-sm flex items-start gap-3.5">
+<span class="material-symbols-outlined text-primary text-[24px] mt-0.5">mark_email_read</span>
+<div>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Email Resmi</p>
+<p class="font-body-md text-body-md text-on-background font-semibold">info@belways.co.id</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">sales@belways.co.id</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column: Location & Google Map Box -->
+<div class="lg:col-span-5 space-y-6">
+<div class="bg-surface-card p-6 rounded-xl shadow-md space-y-5">
+<div class="space-y-2">
+<div class="flex items-center gap-2 text-primary font-semibold font-label-md text-label-md">
+<span class="material-symbols-outlined text-[20px]">apartment</span>
+<span>Kantor Pusat Jakarta</span>
+</div>
+<p class="font-body-md text-body-md text-on-background font-semibold">
+                Menara Sudirman Lantai 18
+              </p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Jl. Jend. Sudirman Kav. 60, Senayan, Kebayoran Baru, Jakarta Selatan 12190
+              </p>
+<div class="flex items-center gap-2 pt-1 font-body-sm text-body-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[16px] text-tertiary">schedule</span>
+<span>Senin – Jumat: 08:30 – 17:30 WIB</span>
+</div>
+</div>
+<!-- Styled Map Component with data-location -->
+<div class="relative w-full h-80 rounded-lg overflow-hidden shadow-inner">
+<div class="w-full h-full bg-cover bg-center" data-location="Menara Sudirman, Jakarta Selatan, Indonesia" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCjQ3aCYnhTum0c9itZ3LuExYpXK-SyMAIko-F-O2SOyqQBmDhB7GuxOGPRf-ccTkdP8d0nVoD3F2IJr7kxY20eO-a6hpwhk3HEWK8sTcyEjUwQSwN8uzsNd02ZvIz76O-cjRT8aECsc28pbNEeGz-adh9QUvdQFkUMd6atKYHVArqnY6fiPkO_1Hxm68hhS16qeW1oNDM176L5avtwFTTrc7_UJMVDwrn8B7seAT8')"></div>
+<!-- Overlay Marker Badge -->
+<div class="absolute top-4 left-4 bg-surface-card/95 backdrop-blur-md p-3 rounded shadow-md max-w-[240px]">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-full bg-primary animate-ping"></div>
+<span class="font-label-sm text-label-sm text-on-background font-bold">PT Belways Solusi Digital</span>
+</div>
+<p class="font-body-sm text-[11px] leading-4 text-on-surface-variant mt-1">SCBD Corridor &amp; Financial District</p>
+</div>
+<!-- External Maps Link -->
+<a class="absolute bottom-4 right-4 bg-surface-card/95 hover:bg-surface-card text-primary font-label-sm text-label-sm font-semibold px-3 py-1.5 rounded shadow flex items-center gap-1.5 transition-colors" href="https://maps.google.com/?q=Menara+Sudirman+Jakarta" rel="noopener noreferrer" target="_blank">
+<span>Buka di Google Maps</span>
+<span class="material-symbols-outlined text-[16px]">open_in_new</span>
+</a>
+</div>
+<!-- Trust Badge Box -->
+<div class="p-4 rounded-lg bg-surface-subtle flex items-center justify-between">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary text-[28px]">verified</span>
+<div>
+<p class="font-label-md text-label-md text-on-background font-bold">Respon Garansi 24 Jam</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Non-Disclosure Agreement (NDA) Terjamin</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div></main><footer class="w-full bg-inverse-surface text-inverse-on-surface"><div class="max-w-[1280px] mx-auto px-6 lg:px-8 pt-16 pb-12"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-12"><div class="lg:col-span-4 space-y-4"><div class="flex items-center gap-3"><img alt="Belways Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBSF3X8zVzaWwXNMoXQS9MXVuvLNVfvX5x2aHH79Fx5s2bLD59Q17-j4onEVxisq_4wi4esWNNyz8xzPen2Ys-IJ-29EtY_mHqKvTz2OUHBYwe4Ij5gf_1bUweDHImGWIFjWexaZy5TJIfIV9CfLIEyfbQJCx-OpgDD0qYhUeh13ZkIOc_aqJ9Suf_ugFSl6lcLz8QY6djc_MPra7bHrpk8CQEUZmXHLI-QTNj5AvbB"/><span class="font-headline-sm text-headline-sm text-on-primary font-bold">Belways</span></div><p class="font-body-md text-body-md text-outline-variant max-w-sm">Mitra transformasi digital dan penyedia solusi teknologi informasi terintegrasi untuk korporasi, institusi, dan pemerintahan di seluruh Asia Tenggara.</p><div class="flex items-center gap-3 pt-2"><a aria-label="Corporate Channel" class="w-9 h-9 rounded-full bg-surface-variant/10 hover:bg-primary-container flex items-center justify-center text-inverse-on-surface hover:text-on-primary transition-all" href="#"><span class="material-symbols-outlined text-[18px]">public</span></a><a aria-label="Mail Inquiries" class="w-9 h-9 rounded-full bg-surface-variant/10 hover:bg-primary-container flex items-center justify-center text-inverse-on-surface hover:text-on-primary transition-all" href="#"><span class="material-symbols-outlined text-[18px]">alternate_email</span></a><a aria-label="Live Updates" class="w-9 h-9 rounded-full bg-surface-variant/10 hover:bg-primary-container flex items-center justify-center text-inverse-on-surface hover:text-on-primary transition-all" href="#"><span class="material-symbols-outlined text-[18px]">share</span></a></div></div><div class="lg:col-span-2 space-y-4"><h4 class="font-label-md text-label-md text-sky-tint uppercase tracking-wider font-semibold">Navigasi</h4><ul class="space-y-2.5 font-body-sm text-body-sm"><li data-path="beranda"><a class="text-outline-variant hover:text-inverse-on-surface transition-colors" href="#">Beranda</a></li><li data-path="tentang-kami"><a class="text-outline-variant hover:text-inverse-on-surface transition-colors" href="#">Tentang Kami</a></li><li data-path="layanan"><a class="text-outline-variant hover:text-inverse-on-surface transition-colors" href="#">Layanan</a></li><li data-path="berita"><a class="text-outline-variant hover:text-inverse-on-surface transition-colors" href="#">Berita</a></li><li data-path="kontak"><a class="text-outline-variant hover:text-inverse-on-surface transition-colors" href="#">Kontak</a></li></ul></div><div class="lg:col-span-3 space-y-4"><h4 class="font-label-md text-label-md text-sky-tint uppercase tracking-wider font-semibold">Layanan Utama</h4><ul class="space-y-2.5 font-body-sm text-body-sm text-outline-variant"><li>Arsitektur &amp; Modernisasi Cloud</li><li>Integrasi Enterprise &amp; API</li><li>Keamanan Siber &amp; Audit Kepatuhan</li><li>Pengembangan Solusi Kustom</li><li>Analitika Data &amp; Kecerdasan AI</li></ul></div><div class="lg:col-span-3 space-y-4"><h4 class="font-label-md text-label-md text-sky-tint uppercase tracking-wider font-semibold">Kontak Korporat</h4><div class="space-y-3 font-body-sm text-body-sm text-outline-variant"><div class="flex items-start gap-2.5"><span class="material-symbols-outlined text-[18px] text-sky-tint shrink-0 mt-0.5">location_on</span><span>One Pacific Place, Lantai 15, SCBD, Jl. Jend. Sudirman Kav 52-53, Jakarta Selatan 12190</span></div><div class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px] text-sky-tint shrink-0">call</span><span>+62 21 5567 8900</span></div><div class="flex items-center gap-2.5"><span class="material-symbols-outlined text-[18px] text-sky-tint shrink-0">mail</span><span>corporate@belways.co.id</span></div></div></div></div><div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-outline-variant"><p>© 2025 PT Belways Solusi Digital. Hak cipta dilindungi undang-undang.</p><div class="flex items-center gap-6"><a class="hover:text-inverse-on-surface transition-colors" href="#">Kebijakan Privasi</a><a class="hover:text-inverse-on-surface transition-colors" href="#">Syarat &amp; Ketentuan</a><a class="hover:text-inverse-on-surface transition-colors" href="#">Pusat Bantuan</a></div></div></div></footer></body></html>

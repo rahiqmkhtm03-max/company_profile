@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #004275;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #005a9c;
+  --color-on-primary-container: #afd1ff;
+  --color-primary-fixed: #d2e4ff;
+  --color-primary-fixed-dim: #a1c9ff;
+  --color-on-primary-fixed: #001c37;
+  --color-on-primary-fixed-variant: #00487f;
+
+  --color-secondary: #465f88;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #b6d0ff;
+  --color-on-secondary-container: #3f5881;
+  --color-secondary-fixed: #d6e3ff;
+  --color-secondary-fixed-dim: #aec7f7;
+  --color-on-secondary-fixed: #001b3d;
+  --color-on-secondary-fixed-variant: #2e476f;
+
+  --color-tertiary: #00475a;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #006079;
+  --color-on-tertiary-container: #7edbff;
+  --color-tertiary-fixed: #baeaff;
+  --color-tertiary-fixed-dim: #73d2f7;
+  --color-on-tertiary-fixed: #001f29;
+  --color-on-tertiary-fixed-variant: #004d62;
+
+  --color-surface: #f9f9ff;
+  --color-surface-bright: #f9f9ff;
+  --color-surface-dim: #d0daf1;
+  --color-surface-subtle: #f6f9fc;
+  --color-surface-card: #ffffff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f3ff;
+  --color-surface-container: #e7eeff;
+  --color-surface-container-high: #dee8ff;
+  --color-surface-container-highest: #d8e3f9;
+  --color-surface-variant: #d8e3f9;
+  --color-surface-tint: #1261a3;
+
+  --color-on-surface: #111c2c;
+  --color-on-surface-variant: #414750;
+  --color-background: #f9f9ff;
+  --color-on-background: #111c2c;
+  --color-inverse-surface: #263142;
+  --color-inverse-on-surface: #ebf1ff;
+  --color-inverse-primary: #a1c9ff;
+
+  --color-outline: #727781;
+  --color-outline-variant: #c1c7d2;
+  --color-border-hairline: #e2e8f0;
+  --color-sky-tint: #a0e0ef;
+
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+
+  --font-display: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+  }
+
+  body {
+    background-color: var(--color-surface);
+    color: var(--color-on-surface);
+    font-family: var(--font-sans);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-primary-container);
+    outline-offset: 2px;
+  }
+}

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none" role="img" aria-label="Ilustrasi Keamanan Siber dan Tata Kelola Data UU PDP">
+  <defs>
+    <linearGradient id="sec-bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#003159" />
+      <stop offset="100%" stop-color="#00475A" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#sec-bg)" />
+  <circle cx="600" cy="338" r="240" stroke="#60C1E5" stroke-opacity="0.22" stroke-width="2" />
+  <circle cx="600" cy="338" r="175" stroke="#A0E0EF" stroke-opacity="0.35" stroke-width="2" stroke-dasharray="10 8" />
+  <!-- Shield Center -->
+  <path d="M600 165L745 220V340C745 432 683 508 600 538C517 508 455 432 455 340V220L600 165Z" fill="#005A9C" stroke="#A0E0EF" stroke-width="4" />
+  <path d="M555 342L588 375L652 302" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Side Compliance Nodes -->
+  <rect x="140" y="210" width="220" height="90" rx="12" fill="#FFFFFF" fill-opacity="0.1" stroke="#A0E0EF" stroke-opacity="0.4" />
+  <rect x="165" y="238" width="130" height="14" rx="4" fill="#60C1E5" />
+  <rect x="165" y="264" width="170" height="12" rx="4" fill="#FFFFFF" fill-opacity="0.55" />
+
+  <rect x="840" y="375" width="220" height="90" rx="12" fill="#FFFFFF" fill-opacity="0.1" stroke="#A0E0EF" stroke-opacity="0.4" />
+  <rect x="865" y="403" width="130" height="14" rx="4" fill="#60C1E5" />
+  <rect x="865" y="429" width="170" height="12" rx="4" fill="#FFFFFF" fill-opacity="0.55" />
+</svg>
